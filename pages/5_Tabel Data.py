@@ -3,12 +3,12 @@ import pandas as pd
 from transform import transform_data
 
 st.set_page_config(
-    page_title="Dashboard Team PO PT PEP Bunyu Field",
+    page_title="Dashboard",
     layout="wide",
     initial_sidebar_state="expanded"
 )
 
-st.title("📊 Tabel Data Production Operations PT Pertamina EP Asset 5 Bunyu Field")
+st.title("📊 Tabel Data")
 st.divider()
 
 bulan = st.sidebar.selectbox("Pilih Bulan", 

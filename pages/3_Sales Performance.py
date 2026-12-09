@@ -2,7 +2,7 @@ import streamlit as st
 from transform import transform_data
 
 st.set_page_config(
-    page_title="Dashboard Team PO PT PEP Bunyu Field",
+    page_title="Dashboard",
     layout="wide",
     initial_sidebar_state="expanded"
 )

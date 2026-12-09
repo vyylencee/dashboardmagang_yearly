@@ -4,7 +4,7 @@ import pandas as pd
 from datetime import date, timedelta
 
 st.set_page_config(
-    page_title="Dashboard Team PO PT PEP Bunyu Field",
+    page_title="Dashboard",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -16,7 +16,7 @@ try :
     maxDate = tabelOilGas["DATE"].max()
     thisMonth = date.today().month
 
-    st.title("Dashboard Production Operations PT Pertamina EP Asset 5 Bunyu Field")
+    st.title("Dashboard Fungsi A pada Perusahaan XYZ")
     st.subheader(f"Periode tahun {tabelOilGas['DATE'].max().year}")
 
 
@@ -201,7 +201,7 @@ try :
         st.dataframe(tabelOilGas.loc[tanggal, ["DATE", "KETERANGAN LOW/GAIN/OFF"]], hide_index=True)
 
     with graph :
-        st.subheader("💹 Gas Sales Field Bunyu")
+        st.subheader("💹 Gas Sales")
 
         nilai = tabelOilGas[["DATE", "TOTAL SALES"]].copy()
         nilai["TOTAL SALES"] = nilai["TOTAL SALES"] / 1000

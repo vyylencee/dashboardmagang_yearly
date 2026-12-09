@@ -11,7 +11,7 @@ waktuUpload = dt.datetime.now(ZoneInfo("Asia/Makassar"))
 PATH_LOG = "data/log upload.csv"
 
 st.set_page_config(
-    page_title="Dashboard Team PO PT PEP Bunyu Field",
+    page_title="Dashboard",
     layout="wide",
     initial_sidebar_state="expanded"
 )
